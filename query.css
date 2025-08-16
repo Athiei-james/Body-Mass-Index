@@ -1,0 +1,271 @@
+/* *************************/
+/* BELOW 1344px (Smaller desktops) */
+/**************************/
+
+@media (max-width: 90em) {
+  html {
+    font-size: 56.25%;
+  }
+}
+
+@media (max-width: 81em) {
+  html {
+    font-size: 50%;
+  }
+  .hero {
+    gap: 10rem;
+  }
+}
+
+@media (max-width: 74em) {
+  .hero {
+    gap: 9rem;
+  }
+}
+
+/* Tablets view */
+@media (max-width: 64em) {
+  html {
+    font-size: 56.25%;
+  }
+
+  /* Section body-mass */
+  .body-mass {
+    padding: 3.2rem 4.1rem 0;
+  }
+
+  .svg--logo {
+    text-align: center;
+    margin: 0;
+  }
+
+  .svg-logo {
+    width: 3.7rem;
+    height: 3.7rem;
+  }
+
+  .BMI-calculator {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .body-mass::before {
+    width: 100%;
+  }
+
+  .heading-primary {
+    font-size: 4.8rem;
+    text-align: center;
+    margin: 4rem 0 2.4rem;
+  }
+
+  .text-description {
+    text-align: center;
+    margin-bottom: 4rem;
+  }
+
+  /* Section hero */
+  .section-hero {
+    padding: 0 4.3rem;
+    margin: 0;
+  }
+
+  .hero {
+    gap: 7.2rem;
+  }
+
+  .hero-img {
+    margin-left: -11rem;
+    width: 43.5rem;
+    height: 41.2rem;
+  }
+
+  .text-box {
+    padding: 3.5rem 0;
+  }
+
+  .hero-text {
+    margin: 0;
+  }
+
+  .pattern-curved-line {
+    display: none;
+  }
+
+  .heading-secondary {
+    font-size: 3.2rem;
+  }
+
+  /* Features */
+  .features {
+    padding: 5rem 3.9rem;
+  }
+
+  .healthy-routin {
+    flex-direction: column;
+    gap: 4rem;
+  }
+
+  .regular-exercise {
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+  }
+
+  .icon {
+    display: flex;
+    align-items: center;
+    margin: 0;
+  }
+
+  /* Section limitation */
+  .section-limitation {
+    padding: 9.6rem 3.9rem;
+  }
+
+  .limitation-of-BMI::before {
+    display: none;
+  }
+
+  .limitation-of-BMI {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .limitation-bmi {
+    text-align: center;
+    margin-bottom: 3.2rem;
+  }
+
+  .gender {
+    width: 50%;
+    order: 2;
+    margin: 0 auto;
+  }
+
+  .pregnancy-race,
+  .age-muscle {
+    display: flex;
+    gap: 3.2rem;
+  }
+}
+
+/* **************** */
+/* *** Phone *** */
+@media (max-width: 34em) {
+  /* section body mass */
+  .body-mass {
+    padding: 3.2rem 2.4rem 0;
+  }
+
+  .heading-primary {
+    margin: 3.2rem 0 2.4rem;
+  }
+
+  .text-description {
+    margin-bottom: 3.2rem;
+  }
+
+  .enter-your-BMI,
+  .BMI-result {
+    border-radius: 1.6rem;
+  }
+
+  .welcome {
+    margin-bottom: 2.4rem;
+  }
+
+  .bmi--result {
+    display: flex;
+    flex-direction: column;
+    gap: 2.4rem;
+  }
+
+  .height-input,
+  .weight-input,
+  .imperial-ft,
+  .imperial-in,
+  .imperial-st,
+  .imperial-ibs {
+    max-width: 50%;
+  }
+
+  .metric-unit,
+  .imperial-unit {
+    width: 3.5rem;
+    height: 2.9rem;
+  }
+
+  .metric-system,
+  .imperial-system {
+    grid-template-columns: 1fr;
+    gap: 1.6rem;
+  }
+
+  /* Section-hero */
+  .section-hero {
+    padding: 0;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 4.8rem;
+  }
+
+  .text-box {
+    padding: 0 2.4rem;
+  }
+
+  .hero-img {
+    margin: 0;
+    width: 100%;
+    height: auto;
+  }
+
+  /* Section-feature */
+  .features {
+    padding: 5.6rem 2.4rem;
+  }
+
+  .healthy-routin {
+    gap: 4rem;
+  }
+
+  .regular-exercise {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4rem;
+  }
+
+  .icon {
+    margin-bottom: 3.2rem;
+  }
+
+  .imperial-ft,
+  .imperial-ibs,
+  .imperial-in,
+  .imperial-st {
+    width: 100%;
+  }
+
+  .limitation-of-BMI {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .limitation-bmi {
+    text-align: center;
+  }
+
+  .gender {
+    width: 100%;
+  }
+
+  .pregnancy-race,
+  .age-muscle {
+    display: flex;
+    flex-direction: column;
+    gap: 3.2rem;
+  }
+}

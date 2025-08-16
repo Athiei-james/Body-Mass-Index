@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="starter-code/assets/images/favicon-32x32.png" />
+    <link href="style.css" rel="stylesheet" />
+    <link href="query.css" rel="stylesheet" />
+    <title>BMI-CALCULATOR</title>
+  </head>
+  <body>
+    <section class="body-mass">
+      <div class="BMI-container container">
+        <figure class="svg--logo">
+          <img
+            src="starter-code/assets/images/logo.svg"
+            alt="svg logo"
+            class="svg-logo"
+          />
+        </figure>
+        <div class="BMI-calculator">
+          <div class="body-mass-index">
+            <h1 class="heading-primary">
+              Body Mass<br />
+              Index Calculator
+            </h1>
+            <p class="text-description">
+              Better understand your weight in relation to your height using our
+              body mass index (BM) calculator. While BMI is not the sole
+              determinant of a healthy weight, it offers a valuable starting
+              point to evaluate your overall health and well-being.
+            </p>
+          </div>
+
+          <div class="body-mass-details">
+            <p class="details">Enter your details below</p>
+
+            <div class="switich">
+              <div class="switch-units">
+                <div class="active-btn btn--metric">
+                  <button class="btn metric-btn"></button>
+                </div>
+                <p class="metric">Metric</p>
+              </div>
+              <div class="switch-units">
+                <div class="not-active btn--imperial">
+                  <button class="btn imperial-btn"></button>
+                </div>
+                <p class="imperial">Imperial</p>
+              </div>
+            </div>
+
+            <form action="#" class="cta-form">
+              <div class="metric-system">
+                <div class="units">
+                  <p>Height</p>
+                  <div class="input-container">
+                    <input
+                      type="number"
+                      placeholder="0"
+                      name="height"
+                      class="height-input"
+                    />
+                    <input
+                      type="text"
+                      placeholder="cm"
+                      name="centimeter"
+                      class="metric-unit"
+                    />
+                  </div>
+                </div>
+                <div class="units">
+                  <p>Weight</p>
+                  <div class="input-container">
+                    <input
+                      type="number"
+                      placeholder="0"
+                      name="weight"
+                      class="weight-input"
+                    />
+                    <input
+                      type="text"
+                      placeholder="kg"
+                      name="kilogram"
+                      class="metric-unit"
+                    />
+                  </div>
+                </div>
+              </div>
+              <div class="imperial-system hidden">
+                <div class="units">
+                  <p>Height</p>
+                  <div class="imperial-height">
+                    <div class="input-container">
+                      <input
+                        type="number"
+                        placeholder="0"
+                        name="height"
+                        class="imperial-ft"
+                      />
+                      <input
+                        type="text"
+                        placeholder="ft"
+                        name="foot"
+                        class="imperial-unit"
+                      />
+                    </div>
+                    <div class="input-container">
+                      <input
+                        type="number"
+                        placeholder="0"
+                        name="height"
+                        class="imperial-in"
+                      />
+                      <input
+                        type="text"
+                        placeholder="in"
+                        name="inch"
+                        class="imperial-unit"
+                      />
+                    </div>
+                  </div>
+                </div>
+                <div class="units">
+                  <p>weight</p>
+                  <div class="imperial-weight">
+                    <div class="input-container">
+                      <input
+                        type="number"
+                        placeholder="0"
+                        name="height"
+                        class="imperial-st"
+                      />
+                      <input
+                        type="text"
+                        placeholder="st"
+                        name="stone"
+                        class="imperial-unit"
+                      />
+                    </div>
+                    <div class="input-container">
+                      <input
+                        type="number"
+                        placeholder="0"
+                        name="height"
+                        class="imperial-ibs"
+                      />
+                      <input
+                        type="text"
+                        placeholder="Ibs"
+                        name="pounds"
+                        class="imperial-unit"
+                      />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </form>
+
+            <div class="enter-your-BMI">
+              <p class="welcome">Welcome!</p>
+              <p class="instructions">
+                Enter your height and weight and you'll see your BMI result here
+              </p>
+            </div>
+            <div class="BMI-result hidden">
+              <div class="bmi--result">
+                <div class="your-BMI">
+                  <p class="your-BMI-result">Your BMI is...</p>
+                  <p class="BMI">24.3</p>
+                </div>
+                <div>
+                  <p class="BMI-range">
+                    Your BMI suggests you're
+                    <span class="health-classification">healthy weight</span
+                    >.Your ideal weight is between
+                    <span class="bmi-range">63.3kgs - 85.2kgs</span>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section-hero">
+      <div class="hero container">
+        <div class="img-box">
+          <img
+            src="starter-code/assets/images/image-man-eating.webp"
+            alt="Man eating web"
+            class="hero-img"
+          />
+        </div>
+        <div class="text-box">
+          <figure class="img-curved-line">
+            <img
+              src="starter-code/assets/images/pattern-curved-line-left.svg"
+              alt="curved-line"
+              class="pattern-curved-line"
+            />
+          </figure>
+          <h2 class="heading-secondary">What your BMI result means</h2>
+          <p class="hero-text">
+            A BMI range of 18.5 to 24.9 is considered a 'healthy weight.'
+            Maintaining a healthy weight may lower your chances of experiencing
+            health issues later on, such as obesity and type 2 diabetes. Aim for
+            a nutritious diet with reduced fat and sugar content, incorporating
+            ample fruits and vegetables. Additionally, strive for regular
+            physical activity, ideally about 30 minutes daily for five days a
+            week.
+          </p>
+        </div>
+      </div>
+    </section>
+    <section class="section-feature">
+      <div class="features">
+        <div class="healthy-routin">
+          <div class="regular-exercise">
+            <img
+              src="starter-code/assets/images/icon-eating.svg"
+              alt="icon eating"
+              class="icon"
+            />
+
+            <div>
+              <p class="feature-title">Healthy eating</p>
+              <p class="feature-text">
+                Healthy eating promotes weight control, disease prevention,
+                better digestion, immunity, mental clarity, and mood.
+              </p>
+            </div>
+          </div>
+          <div class="regular-exercise">
+            <img
+              src="starter-code/assets/images/icon-exercise.svg"
+              alt="icon exercise"
+              class="icon"
+            />
+            <div>
+              <p class="feature-title">Regular exercise</p>
+              <p class="feature-text">
+                Exercise improves fitness, aids weight control, elevates mood,
+                and reduces disease risk, fostering wellness and longevity.
+              </p>
+            </div>
+          </div>
+          <div class="regular-exercise">
+            <img
+              src="starter-code/assets/images/icon-sleep.svg"
+              alt="icon sleep"
+              class="icon"
+            />
+            <div>
+              <p class="feature-title">Adequate sleep</p>
+              <p class="feature-text">
+                Sleep enhances mental clarity, emotional stability, and physical
+                wellness, promoting overall restoration and rejuvenation.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section-limitation">
+      <div class="limitation-of-BMI">
+        <div class="limitation-bmi">
+          <h3 class="heading-tertiary">Limitations of BMI</h3>
+          <p class="text">
+            Although BMI is often a practical indicator of healthy weight, it is
+            not suited for every person. Specific groups should carefully
+            consider their BMI outcomes, and in certain cases, the measurement
+            may not be beneficial to use.
+          </p>
+        </div>
+        <div class="box gender">
+          <div>
+            <img
+              src="starter-code/assets/images/icon-gender.svg"
+              alt="gender-icon"
+            />
+            <p class="sub-title">Gender</p>
+          </div>
+          <p class="text">
+            The development and body fat composition of girls and boys vary with
+            age. Consequently, a child's age and gender are considered when
+            evaluating their BMI.
+          </p>
+        </div>
+        <div class="age-muscle">
+          <div class="box">
+            <div>
+              <img
+                src="starter-code/assets/images/icon-age.svg"
+                alt="gender-icon"
+              />
+              <p class="sub-title">Age</p>
+            </div>
+            <p class="text">
+              In aging individuals, increased body fat and muscle loss may cause
+              BMI to underestimate body fat content.
+            </p>
+          </div>
+
+          <div class="box">
+            <div>
+              <img
+                src="starter-code/assets/images/icon-muscle.svg"
+                alt="gender-icon"
+              />
+              <p class="sub-title">Muscle</p>
+            </div>
+            <p class="text">
+              BMI may misclassify muscular individuals as overweight or obese,
+              as it doesn't differentiate muscle from fat.
+            </p>
+          </div>
+        </div>
+        <div class="pregnancy-race">
+          <div class="box">
+            <div>
+              <img
+                src="starter-code/assets/images/icon-pregnancy.svg"
+                alt="gender-icon"
+              />
+              <p class="sub-title">Pregnancy</p>
+            </div>
+            <p class="text">
+              Expectant mothers experience weight gain due to their growing
+              baby. Maintaining a healthy pre-pregnancy BMI is advisable to
+              minimise health risks for both mother and child.
+            </p>
+          </div>
+          <div class="box">
+            <div>
+              <img
+                src="starter-code/assets/images/icon-race.svg"
+                alt="gender-icon"
+              />
+              <p class="sub-title">Race</p>
+            </div>
+            <p class="text">
+              Certain health concerns may affect individuals of some Black and
+              Asian origins at lower BMIs than others. To learn more, it is
+              advised to discuss this with your GP or practice nurse.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <script src="script.js"></script>
+  </body>
+</html>
